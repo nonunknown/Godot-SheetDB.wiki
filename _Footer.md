@@ -1,0 +1,1 @@
+- Sheet-best documentation - https://sheet.best/dashboard/docs/get-read-rows-from-the-sheet
