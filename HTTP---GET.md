@@ -1,6 +1,6 @@
 # Get requests
 
-- Sheet-best documentation - https://sheet.best/dashboard/docs/get-read-rows-from-the-sheet
+
 
 - Note that all requests are async, this means that we need a separate thread to get the response
 
