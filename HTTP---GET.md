@@ -1,6 +1,6 @@
 # Get requests
 
-### Sheet-best documentation - https://sheet.best/dashboard/docs/get-read-rows-from-the-sheet
+- Sheet-best documentation - https://sheet.best/dashboard/docs/get-read-rows-from-the-sheet
 
 - Note that all requests are async, this means that we need a separate thread to get the response
 
@@ -43,11 +43,16 @@ public static async Task<String> GetUserByID(string ID)
 - take a look at you api_url var if it does not have a slash in the end
 - see sheet-best docs for filtering data -> https://sheet.best/dashboard/docs/filtering-data
 - this is my sheet at the moment:
+
 ![](https://i.imgur.com/xiZGjyI.png)
+
 We are going to get the godete row
 - run your game and lets see if everything goes well
+
 ![](https://i.imgur.com/pP1fJjD.png)
-voila!!! Don't worry if your code did not worked, the problem is that our code is working but is far from perfect! We need to handle errors.
+
+voila!!!
+- Don't worry if your code did not worked, the problem is that our code is working but is far from perfect! We need to handle errors.
 ```csharp
 
 public static async Task<String> GetUserByID(string ID) {
